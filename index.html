@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#181721">
+<meta name="theme-color" content="#ffffff">
 <meta name="rewind-share-url" content="https://rewind-mixtape-1990-2005.briny-cod-6989.chatgpt.site">
 <meta name="description" content="REWIND: 2,000 music trivia cards from 1990–2005. Two players or multiplayer teams. Score as many points as you can in 90 seconds.">
 <title>REWIND — The throwback music game</title>
@@ -38,6 +38,31 @@ dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);bo
 @media(max-width:680px){.mode-option{padding:11px}.mode-option strong{font-size:13px}.mode-option span{font-size:11px}.turn-label strong{max-width:225px;white-space:normal;line-height:1.4;overflow-wrap:anywhere}}
 .pass-status{margin:18px 0 -9px;color:var(--muted);font-size:12px;line-height:1.5;text-align:center}.pass-status.spent{color:var(--pink)}.game-actions .pass-btn{flex:0 0 124px}.outcome-mark.penalty{background:#fa83b520;color:var(--pink)}.turn-result.negative{color:var(--pink)}@media(max-width:680px){.game-actions .pass-btn{flex-basis:112px}}
 .sticker strong{font-size:29px;letter-spacing:-1.5px}.sticker span{font-size:9px;letter-spacing:1.2px}.library-pagination{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:12px;color:var(--muted);margin:15px 0}.library-pagination:empty{display:none}.library-pagination button{min-width:88px;min-height:42px}.library-pagination span{white-space:nowrap}
+
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Archivo+Black&display=swap');
+:root{color-scheme:light;--bg:#fff;--panel:#fff;--raised:#f5f5f5;--text:#171717;--muted:#707070;--line:#e8e8e8;--lime:#e9c52a;--lavender:#3989d5;--pink:#c94750;--blue:#3989d5;--orange:#32a966;--ink:#171717;--font:'Sora',Arial,Helvetica,sans-serif}
+body{background:#fff;color:#171717;font-family:var(--font)}
+.topbar{border-bottom-color:#eee}.brand{color:#171717}.brand-mark{background:#e9c52a;color:#171717}.brand-sub{color:#777}.nav-btn{color:#666}.nav-btn:hover{background:#f4f4f4;color:#171717}
+.home-screen{min-height:calc(100dvh - 170px);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:clamp(44px,8vh,100px) 0 52px}
+.home-brand{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 12px;color:#171717;line-height:.9}
+.home-rewind-icon{font-family:Arial,sans-serif;font-size:clamp(48px,8vw,100px);font-weight:900;letter-spacing:-.13em;transform:scaleX(.95);color:#c94750;white-space:nowrap}
+.home-wordmark{font-family:'Archivo Black','Arial Black',sans-serif;font-style:italic;font-size:clamp(76px,13.5vw,164px);letter-spacing:-.085em;font-weight:900;line-height:.9}
+.home-subtitle{font-size:clamp(14px,1.7vw,19px);font-weight:500;color:#666;letter-spacing:-.3px;margin:15px 0 48px}
+.home-choices{display:grid;grid-template-columns:repeat(2,minmax(220px,330px));gap:18px;width:min(100%,678px);padding:0 16px}
+.home-choice{min-height:150px;border-radius:23px;padding:27px 25px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#171717;transition:transform .18s ease,box-shadow .18s ease}
+.home-choice:hover{transform:translateY(-3px);box-shadow:0 12px 28px #00000012}
+.home-choice strong{font-size:clamp(21px,2.6vw,27px);font-weight:800;letter-spacing:-1.1px}
+.home-choice span{font-size:13px;font-weight:500;opacity:.78}
+.home-choice.duo{background:#c94750;color:#fff}.home-choice.teams{background:#e9c52a;color:#171717}
+.explore-deck{margin:25px 0 0;padding:5px 0;background:none;color:#666;text-decoration:underline;text-underline-offset:4px;font-size:13px;font-weight:500}
+.explore-deck:hover{color:#171717}
+.home-screen+.footer{margin-top:0}
+.setup-panel{background:#fff;border-color:#e8e8e8;box-shadow:0 10px 36px #00000008}.mode-option{background:#fafafa;border-color:#e7e7e7;color:#666}.mode-option strong{color:#171717}.mode-option.selected{border-color:#c94750;background:#c947500d;box-shadow:inset 0 0 0 1px #c94750}.mode-option.selected strong{color:#c94750}
+.start-btn,.primary-btn{background:#e9c52a;color:#171717}.start-btn:hover:not(:disabled),.primary-btn:hover:not(:disabled){background:#f2d54b}
+.genre-chip.selected{background:color-mix(in srgb,var(--accent) 10%,white);color:#171717}.genre-chip{border-color:#e5e5e5;color:#666}.team-input{background:#fafafa;border-color:#e5e5e5}.team-input input{color:#171717}.segmented{background:#f7f7f7;border-color:#e7e7e7}.segmented button.selected{background:#e9c52a;color:#171717}.more-options{border-color:#eee}.footer{border-color:#eee;color:#777}
+@media(max-width:680px){.home-screen{padding-top:clamp(42px,8vh,76px);min-height:calc(100dvh - 143px)}.home-brand{gap:8px}.home-rewind-icon{font-size:clamp(36px,9vw,58px)}.home-wordmark{font-size:clamp(64px,17vw,104px)}.home-subtitle{margin:12px 0 35px}.home-choices{grid-template-columns:1fr;gap:13px;max-width:410px}.home-choice{min-height:112px;border-radius:19px;padding:20px}.explore-deck{margin-top:22px}.topbar{background:#fff}}
+@media(max-width:380px){.home-wordmark{font-size:61px}.home-rewind-icon{font-size:34px}.home-choice{min-height:102px}}
+
 </style>
 </head>
 <body>
@@ -96,12 +121,18 @@ function toast(message){clearTimeout(toastHandle);const el=document.getElementBy
 function updateNav(){document.getElementById('soundToggle').innerHTML=icon(sound?'volume':'mute');document.getElementById('soundToggle').setAttribute('aria-label',sound?'Turn sound off':'Turn sound on');document.getElementById('soundToggle').setAttribute('aria-pressed',String(sound));document.getElementById('deckNav').disabled=!!game&&game.phase!=='finished';document.getElementById('fullscreenToggle').hidden=!document.documentElement.requestFullscreen}
 function eligible(){return CARDS.filter(function(c){return config.genres.includes(c.genre)&&(config.era==='all'||(config.era==='90s'?c.year<2000:c.year>=2000))&&(config.difficulty==='all'||String(c.difficulty)===config.difficulty)&&(config.type==='all'||c.type===config.type)})}
 function optionList(options,value){return options.map(function(o){return '<option value="'+esc(o[0])+'"'+(String(value)===o[0]?' selected':'')+'>'+esc(o[1])+'</option>'}).join('')}
-function setupView(){
-stopTimer();game=null;updateNav();
+function homeView(){
+stopTimer();game=null;document.body.classList.add('home-screen-active');updateNav();
+main.innerHTML='<section class="home-screen" aria-label="Choose how to play"><div class="home-brand"><span class="home-rewind-icon" aria-hidden="true">◀◀</span><h1 class="home-wordmark">Rewind</h1></div><p class="home-subtitle">The throwback music game</p><div class="home-choices"><button class="home-choice duo" data-action="chooseMode" data-mode="duo"><strong>Two players</strong><span>Pass the phone and go head to head</span></button><button class="home-choice teams" data-action="chooseMode" data-mode="teams"><strong>Teams</strong><span>Bring your crew · 2–4 teams</span></button></div><button class="explore-deck" data-action="deck">Explore the deck</button></section>';
+window.scrollTo({top:0,behavior:'instant'});
+}
+function setupView(){homeView()}
+function configureView(){
+document.body.classList.remove("home-screen-active");stopTimer();game=null;updateNav();
 const count=eligible().length,duo=config.mode==='duo',names=duo?config.playerNames:config.teams;
 const genres=Object.keys(GENRES).map(function(k){const g=GENRES[k];return '<button class="genre-chip'+(config.genres.includes(k)?' selected':'')+'" style="--accent:'+g.color+'" data-action="genre" data-genre="'+k+'" aria-pressed="'+config.genres.includes(k)+'"><span class="check-box">'+(config.genres.includes(k)?icon('check'):'')+'</span>'+esc(g.name)+'<span class="genre-total">'+CARDS.filter(function(c){return c.genre===k}).length+'</span></button>'}).join('');
 const people=names.map(function(name,i){const label=(duo?'Player ':'Team ')+(i+1);return '<label class="team-input" style="--accent:'+TEAM_COLORS[i]+'"><span class="team-dot"></span><span class="sr-only">'+label+' name</span><input type="text" maxlength="24" value="'+esc(name)+'" data-team-name="'+i+'" autocomplete="off" placeholder="'+label+'"></label>'}).join('');
-main.innerHTML='<section class="setup" aria-label="Set up your game"><div class="intro"><div class="eyebrow"><span class="line-mark"></span>THE 1990–2005 EDITION</div><h1>You had the CD.<br><em>Prove it.</em></h1><p class="intro-copy">The hooks. The heartbreaks. The lyrics you definitely made up.<br>Get your people. Hit play.</p><div class="album-art" aria-hidden="true"><div class="cd"></div><div class="album-sleeve"><div class="sleeve-top"><span>SIDE A / VOL. 01</span><span>STEREO</span></div><div class="sleeve-title">ALL HITS.<br>NO SKIPS.</div><div class="sleeve-foot">YOUR ERA. YOUR BRAGGING RIGHTS.</div></div><div class="sticker"><strong>'+formatCount(CARDS.length)+'</strong><span>QUESTIONS</span></div></div><div class="intro-facts"><span>'+icon('users')+'2 players or 2–4 teams</span><span>'+icon('cards')+'5 genres</span></div></div><div class="setup-panel">'+
+main.innerHTML='<button class="explore-deck" style="margin:12px 0 0" data-action="backHome">← Back</button><section class="setup" aria-label="Set up your game"><div class="intro"><div class="eyebrow"><span class="line-mark"></span>THE 1990–2005 EDITION</div><h1>You had the CD.<br><em>Prove it.</em></h1><p class="intro-copy">The hooks. The heartbreaks. The lyrics you definitely made up.<br>Get your people. Hit play.</p><div class="album-art" aria-hidden="true"><div class="cd"></div><div class="album-sleeve"><div class="sleeve-top"><span>SIDE A / VOL. 01</span><span>STEREO</span></div><div class="sleeve-title">ALL HITS.<br>NO SKIPS.</div><div class="sleeve-foot">YOUR ERA. YOUR BRAGGING RIGHTS.</div></div><div class="sticker"><strong>'+formatCount(CARDS.length)+'</strong><span>QUESTIONS</span></div></div><div class="intro-facts"><span>'+icon('users')+'2 players or 2–4 teams</span><span>'+icon('cards')+'5 genres</span></div></div><div class="setup-panel">'+
 (saved&&saved.phase!=='finished'?'<div class="resume-banner"><div><strong>Your game is saved.</strong><span>'+esc(saved.teams.map(function(t){return t.name}).join(' vs. '))+'</span></div>'+button('Resume','resume','')+'</div>':'')+
 '<div class="panel-heading"><h2>Make your mixtape</h2><span class="small-tag">GAME NIGHT</span></div><div class="mode-picker" aria-label="Game mode">'+button('<strong>2 players</strong><span>Pass one phone</span>','mode','mode-option'+(duo?' selected':''),'data-mode="duo" aria-pressed="'+duo+'"')+button('<strong>Multiplayer</strong><span>2–4 teams</span>','mode','mode-option'+(!duo?' selected':''),'data-mode="teams" aria-pressed="'+!duo+'"')+'</div>'+
 '<p class="mode-copy">'+(duo?'One reads, one answers. Score as many points as you can, then swap the phone.':'Work with your team to score as many points as you can before the buzzer.')+'</p>'+
@@ -201,10 +232,12 @@ function shareGame(){if(game&&game.phase==='active')pause();const url=SHARE_URL&
 function askHome(){if(!game){setupView();return}if(game.phase==='active')pause();modalType='home';modalShell('Back to the mixtape?','<p class="modal-copy">Your current game will stay saved. You can resume it from the setup screen.</p><div class="modal-actions">'+button('Stay here','closeModal','secondary-btn')+button('Back to setup','goHome','primary-btn')+'</div>')}
 function askNewGame(){if(saved&&saved.phase!=='finished'){modalType='new';modalShell('Start a fresh game?','<p class="modal-copy">This replaces the saved game and its scores with a newly shuffled deck.</p><div class="modal-actions">'+button('Keep my game','closeModal','secondary-btn')+button('Start fresh','confirmStart','primary-btn')+'</div>')}else startGame()}
 const actions={
-mode:function(el){config.mode=el.dataset.mode==='duo'?'duo':'teams';saveConfig();setupView()},
+mode:function(el){config.mode=el.dataset.mode==='duo'?'duo':'teams';saveConfig();configureView()},
+chooseMode:function(el){config.mode=el.dataset.mode==='duo'?'duo':'teams';saveConfig();configureView()},
+backHome:function(){homeView()},
 genre:function(el){const key=el.dataset.genre;if(config.genres.includes(key))config.genres=config.genres.filter(function(g){return g!==key});else config.genres.push(key);el.classList.toggle('selected',config.genres.includes(key));el.setAttribute('aria-pressed',String(config.genres.includes(key)));el.querySelector('.check-box').innerHTML=config.genres.includes(key)?icon('check'):'';updateConfigCount()},
-addTeam:function(){if(config.teams.length<4){config.teams.push('Track '+(config.teams.length+1));saveConfig();setupView()}},
-removeTeam:function(){if(config.teams.length>2){config.teams.pop();saveConfig();setupView()}},
+addTeam:function(){if(config.teams.length<4){config.teams.push('Track '+(config.teams.length+1));saveConfig();configureView()}},
+removeTeam:function(){if(config.teams.length>2){config.teams.pop();saveConfig();configureView()}},
 seconds:function(el){config.seconds=Number(el.dataset.value);el.parentElement.querySelectorAll('button').forEach(function(b){b.classList.toggle('selected',b===el);b.setAttribute('aria-pressed',String(b===el))});saveConfig()},
 rounds:function(el){config.rounds=Number(el.dataset.value);el.parentElement.querySelectorAll('button').forEach(function(b){b.classList.toggle('selected',b===el);b.setAttribute('aria-pressed',String(b===el))});updateConfigCount()},
 startGame:askNewGame,confirmStart:function(){closeModal();startGame()},resume:resume,playTurn:playTurn,reveal:reveal,
